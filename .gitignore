@@ -82,7 +82,6 @@ wheels/
 
 # Virtual environments
 .venv
-.env
 
 test_indices*/
 test_*.py
@@ -109,3 +108,5 @@ apps/multimodal/vision-based-pdf-multi-vector/multi-vector-colpali-native-weavia
 
 # AUR build directory (Arch Linux)
 paru-bin/
+config.bat
+node_modules
